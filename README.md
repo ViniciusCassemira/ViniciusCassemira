@@ -6,7 +6,7 @@
 
 #
 
-<p>Estudante de Desenvolvimento de Software na Faculdade de Tecnologia de Jahu. Atualmente atuo como DevOps, cuidando da estabilidade e da infraestrutura de diversas aplicações. No momento, tenho me dedicado aos estudos de Linux, redes e fundamentos de sistemas. Gosto de aprender novas tecnologias e aplicá-las na criação de soluções eficientes e inovadoras.</p>
+<p>Tecnólogo em Desenvolvimento de Software Multiplataforma pela Faculdade de Tecnologia de Jahu, com dois anos de experiência como DevOps, cuidando da estabilidade e da infraestrutura de diversas aplicações. No momento, tenho me dedicado aos estudos de Linux, redes e fundamentos de sistemas. Gosto de aprender novas tecnologias e aplicá-las na criação de soluções eficientes e inovadoras.</p>
 
 #
 
